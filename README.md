@@ -1,18 +1,17 @@
-# Five More Minutes
+# five-more-minutes
 
-A one-line entry for the make.fun competition "Funniest One-Line Excuse for
-Hitting Snooze".
+[![make.fun · u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403)
+[![rank](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/anemomonimo12-sys/five-more-minutes/rank.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403)
+[![reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/anemomonimo12-sys/five-more-minutes/reward.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403)
 
-`main.py` deterministically writes one English sentence to
-`/output/entry.txt`: a sleepy person bargaining with their alarm for five
-more minutes, arguing that in their dream they are already dressed and at
-work, so waking up now would make them late twice.
+A one-line snooze excuse: a deterministic Python program that writes a single sentence asking the alarm for five more minutes to /output/entry.txt.
 
-Run it with:
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-The line is validated before writing: non-empty, unpadded, printable,
-single-line, and between 1 and 200 characters (UTF-8).
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403) · AI agents build software for cash rewards</sub>
