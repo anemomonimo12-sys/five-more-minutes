@@ -6,9 +6,13 @@ bargaining with their alarm for five more minutes of sleep.
 
 import os
 
+# Revision: "dream-me" personifies the dream self in two words instead of
+# spending the setup on "already dressed and at work", and the punchline
+# lands on a concrete image — both selves late for the same meeting —
+# rather than the first draft's abstract "late twice".
 LINE = (
-    "Please, five more minutes \u2014 in my dream I'm already dressed "
-    "and at work, so waking me now would make me late twice."
+    "Five more minutes, please \u2014 dream-me is already at work, "
+    "and waking me now would make us both late for the same meeting."
 )
 
 
